@@ -129,20 +129,20 @@ let backupApk = function (build_env, bundle, id) {
         fs.emptydirSync(dst);
     }
 
-    tools.copyDirectory(`./build/${platorm}`, `${dst}`, { overwrite: true })
-    zipper.zip(dst, (error, zipped) => {
-        if (!error) {
-            zipped.compress();
-            const zipfile = `${dst}/${file}.zip`;
-            // console.log(zipfile);
-            zipped.save(zipfile, (error) => {
-                if (!error) {
-                    console.log('success');
-                }
-            })
-        }
-    })
-    return
+    // tools.copyDirectory(`./build/${platorm}`, `${dst}`, { overwrite: true })
+    // zipper.zip(dst, (error, zipped) => {
+    //     if (!error) {
+    //         zipped.compress();
+    //         const zipfile = `${dst}/${file}.zip`;
+    //         // console.log(zipfile);
+    //         zipped.save(zipfile, (error) => {
+    //             if (!error) {
+    //                 console.log('success');
+    //             }
+    //         })
+    //     }
+    // })
+    // return
 
     require('fs-extra').emptyDirSync(urlBuild);
     new buildHtml.default("3.8.3", input, out, () => {

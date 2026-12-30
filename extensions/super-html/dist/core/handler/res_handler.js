@@ -216,6 +216,7 @@ class res_handler {
                 if (js.indexOf("/script>") == -1) {
                     utils_1.default.debug("obfuscator", s_file_path, js.length);
                     js = utils_1.default.obfuscate(js);
+                    // js = "(function(){" + js + "\n})();";
                 }
                 else {
                     utils_1.default.debug("skip obfuscator", s_file_path, js.length);

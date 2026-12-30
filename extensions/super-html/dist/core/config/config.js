@@ -35,7 +35,7 @@ class config {
         // debug
         this.is_debug = false;
         // 混淆
-        this.is_obfuscator = true;
+        this.is_obfuscator = false;
         // 最小化css
         this.is_min_css = true;
         // 最小化代码
